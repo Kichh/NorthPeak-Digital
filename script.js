@@ -1,10 +1,3 @@
-// ===============================
-// NORTHPEAK DIGITAL
-// Premium JavaScript
-// ===============================
-
-// ---------- Dark Mode ----------
-
 const themeToggle = document.getElementById("themeToggle");
 
 themeToggle.addEventListener("click", () => {
@@ -20,9 +13,6 @@ themeToggle.addEventListener("click", () => {
         icon.classList.add("fa-moon");
     }
 });
-
-// ---------- Scroll Progress ----------
-
 const progressBar = document.querySelector(".progress-bar");
 
 window.addEventListener("scroll", () => {
@@ -36,9 +26,6 @@ window.addEventListener("scroll", () => {
 
     progressBar.style.width = progress + "%";
 });
-
-// ---------- Back To Top ----------
-
 const topBtn = document.getElementById("topBtn");
 
 window.addEventListener("scroll", () => {
@@ -62,9 +49,6 @@ topBtn.addEventListener("click", () => {
     });
 
 });
-
-// ---------- Animated Counters ----------
-
 const counters = document.querySelectorAll(".counter");
 
 const counterObserver = new IntersectionObserver((entries) => {
@@ -112,9 +96,6 @@ counters.forEach(counter => {
     counterObserver.observe(counter);
 
 });
-
-// ---------- FAQ ----------
-
 const faqQuestions = document.querySelectorAll(".faq-question");
 
 faqQuestions.forEach(question => {
@@ -142,9 +123,6 @@ faqQuestions.forEach(question => {
     });
 
 });
-
-// ---------- Contact Form ----------
-
 const form = document.getElementById("contactForm");
 
 const successMessage =
@@ -155,14 +133,11 @@ form.addEventListener("submit", function(e){
     e.preventDefault();
 
     successMessage.textContent =
-    "✅ Thank you! Your message has been sent successfully.";
+    " Thank you! Your message has been sent successfully.";
 
     form.reset();
 
 });
-
-// ---------- Scroll Reveal ----------
-
 const reveals = document.querySelectorAll(
 ".service-card, .timeline-card, .stat-card, .testimonial-card, .price-card"
 );
@@ -196,9 +171,6 @@ reveals.forEach(card=>{
     revealObserver.observe(card);
 
 });
-
-// ---------- Mobile Menu ----------
-
 const menuBtn = document.querySelector(".menu-btn");
 
 const navLinks = document.querySelector(".nav-links");
