@@ -1,8 +1,3 @@
-/* ===============================
-   NORTHPEAK DIGITAL
-   Premium Stylesheet
-================================ */
-
 :root{
     --primary:#3b82f6;
     --secondary:#06b6d4;
@@ -43,9 +38,6 @@ body{
     overflow-x:hidden;
     transition:.35s;
 }
-
-/* Animated background */
-
 body::before{
     content:"";
     position:fixed;
@@ -56,9 +48,6 @@ body::before{
     radial-gradient(circle at 70% 85%,rgba(6,182,212,.18),transparent 35%);
     z-index:-2;
 }
-
-/* Scrollbar */
-
 ::-webkit-scrollbar{
     width:10px;
 }
@@ -67,9 +56,6 @@ body::before{
     background:linear-gradient(var(--primary),var(--secondary));
     border-radius:20px;
 }
-
-/* ================= NAVBAR ================= */
-
 header{
     position:fixed;
     top:0;
@@ -154,9 +140,6 @@ header{
 .menu-btn:hover{
     transform:rotate(15deg) scale(1.08);
 }
-
-/* ================= HERO ================= */
-
 .hero{
     min-height:100vh;
     display:grid;
@@ -218,9 +201,6 @@ header{
     transform:translateY(-5px);
     box-shadow:var(--shadow);
 }
-
-/* Floating illustration */
-
 .hero-image{
     position:relative;
     display:flex;
@@ -292,9 +272,6 @@ header{
         opacity:.4;
     }
 }
-
-/* ================= SECTIONS ================= */
-
 section{
     padding:90px 30px;
 }
@@ -312,10 +289,6 @@ section{
 .section-title p{
     color:var(--muted);
 }
-/* =====================================
-   TRUSTED BRANDS
-===================================== */
-
 .trusted{
     text-align:center;
     padding:70px 30px;
@@ -348,11 +321,6 @@ section{
     transform:translateY(-8px);
     background:linear-gradient(90deg,var(--primary),var(--secondary));
 }
-
-/* =====================================
-   SERVICES
-===================================== */
-
 .services-grid{
 
     max-width:1200px;
@@ -444,11 +412,6 @@ section{
     line-height:1.8;
 
 }
-
-/* =====================================
-   PROCESS
-===================================== */
-
 .timeline{
 
     max-width:1200px;
@@ -528,11 +491,6 @@ section{
     line-height:1.8;
 
 }
-
-/* =====================================
-   STATS
-===================================== */
-
 .stats{
 
     max-width:1200px;
@@ -594,11 +552,6 @@ section{
     color:var(--muted);
 
 }
-
-/* =====================================
-   TESTIMONIALS
-===================================== */
-
 .testimonial-grid{
 
     max-width:1200px;
@@ -666,10 +619,6 @@ section{
     color:var(--secondary);
 
 }
-/* =====================================
-   PRICING
-===================================== */
-
 .pricing-grid{
     max-width:1200px;
     margin:auto;
@@ -728,11 +677,6 @@ section{
     font-size:.8rem;
     font-weight:700;
 }
-
-/* =====================================
-   FAQ
-===================================== */
-
 .faq-container{
     max-width:900px;
     margin:auto;
@@ -769,11 +713,6 @@ section{
     color:var(--muted);
     line-height:1.8;
 }
-
-/* =====================================
-   CONTACT
-===================================== */
-
 .contact form{
     max-width:700px;
     margin:auto;
@@ -809,11 +748,6 @@ textarea{
     color:#22c55e;
     font-weight:600;
 }
-
-/* =====================================
-   FOOTER
-===================================== */
-
 footer{
     background:var(--dark2);
     padding:80px 30px 30px;
@@ -872,11 +806,6 @@ footer{
     color:var(--secondary);
     text-decoration:none;
 }
-
-/* =====================================
-   BACK TO TOP
-===================================== */
-
 #topBtn{
     position:fixed;
     right:25px;
@@ -892,11 +821,6 @@ footer{
     z-index:999;
     box-shadow:var(--shadow);
 }
-
-/* =====================================
-   SCROLL PROGRESS BAR
-===================================== */
-
 .progress-bar{
     position:fixed;
     top:0;
@@ -906,11 +830,6 @@ footer{
     background:linear-gradient(90deg,var(--primary),var(--secondary));
     z-index:9999;
 }
-
-/* =====================================
-   RESPONSIVE
-===================================== */
-
 @media(max-width:992px){
 
 .hero{
