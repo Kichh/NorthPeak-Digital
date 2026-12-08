@@ -1,8 +1,8 @@
-# 🚀 NorthPeak Digital
+#  NorthPeak Digital
 
 A modern, responsive one-page agency website created for the **Digital Heroes Web Development Qualification Task**.
 
-## 🌟 Features
+## Features
 
 - Responsive Design (Mobile, Tablet & Desktop)
 - Modern Glassmorphism UI
@@ -23,7 +23,7 @@ A modern, responsive one-page agency website created for the **Digital Heroes We
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
@@ -33,7 +33,7 @@ A modern, responsive one-page agency website created for the **Digital Heroes We
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 NorthPeak-Digital/
@@ -49,7 +49,7 @@ NorthPeak-Digital/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 1. Clone the repository:
 
@@ -63,7 +63,7 @@ git clone https://github.com/Kichh/NorthPeak-Digital.git
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 This project can be deployed using:
 
@@ -73,7 +73,7 @@ This project can be deployed using:
 
 ---
 
-## 📈 Lighthouse Goals
+##  Lighthouse Goals
 
 - Performance: 95+
 - Accessibility: 100
@@ -82,13 +82,13 @@ This project can be deployed using:
 
 ---
 
-## 🤖 AI Usage
+##  AI Usage
 
 AI was used to help brainstorm the layout, review accessibility, and suggest performance improvements. The design, customization, testing, and final implementation were completed and refined for this project.
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 Add screenshots after deployment.
 
@@ -101,7 +101,7 @@ Example:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Naveen Georgy Soy
 
